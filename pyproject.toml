@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uuidpeek"
+version = "0.1.0"
+description = "Decode, validate and generate UUIDs (v1-v8, Nil, Max) with RFC 9562 timestamp extraction. Zero dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["uuid", "uuidv7", "rfc9562", "cli", "inspector"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+uuidpeek = "uuidpeek.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["uuidpeek*"]
